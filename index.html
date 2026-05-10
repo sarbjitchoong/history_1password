@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A premium year-by-year history chronicle for 1Password.">
+    <title>1Password History</title>
+    <link rel="icon" href="assets/1Password-Lock-Blue.svg" type="image/svg+xml">
+    <link rel="preload" href="styles.css?v=3" as="style">
+    <link rel="stylesheet" href="styles.css?v=3">
+  </head>
+  <body>
+    <div class="app-shell" data-app>
+      <canvas class="vault-canvas" data-canvas aria-hidden="true"></canvas>
+
+      <header class="site-header">
+        <a class="brand-lockup" href="#chronicle" aria-label="1Password history home">
+          <span class="brand-plate">
+            <img src="assets/1Password-Logo-Light.svg" alt="1Password">
+          </span>
+          <span class="site-title">
+            <strong>Access Chronicle</strong>
+            <small>2005 - 2026</small>
+          </span>
+        </a>
+
+        <p class="stellar-line" aria-hidden="true">Trust Is Built One Sign-In at a Time</p>
+
+        <nav class="header-actions" aria-label="References">
+          <button class="icon-button" type="button" data-open="sources" aria-label="Open reference materials">i</button>
+        </nav>
+      </header>
+
+      <main id="chronicle" class="chronicle" tabindex="-1">
+        <section class="stage" aria-labelledby="active-year">
+          <div class="era-kicker" data-era-label>Origin</div>
+          <div class="year-orbit" aria-live="polite">
+            <span id="active-year" data-year>2005</span>
+          </div>
+        </section>
+
+        <article class="event-panel">
+          <div class="event-meta">
+            <span class="category-pill" data-category>Origin</span>
+            <span data-location>Canada</span>
+          </div>
+          <h1 data-title>Two builders turn a password problem into a company</h1>
+          <p data-summary>Dave Teare and Roustem Karimov built 1Password to solve their own password management problem.</p>
+          <div class="panel-actions">
+            <button class="text-button" type="button" data-prev>Previous</button>
+            <button class="text-button text-button--solid" type="button" data-next>Next</button>
+          </div>
+        </article>
+
+        <aside class="era-stack" aria-label="Timeline eras" data-era-stack></aside>
+
+        <aside class="year-rail" aria-label="History years">
+          <div class="rail-track" data-year-rail></div>
+        </aside>
+
+        <aside class="detail-card" aria-label="Selected milestone">
+          <p class="label">Milestone</p>
+          <h2 data-detail-title>Two builders turn a password problem into a company</h2>
+          <p data-detail-copy>The idea was simple and durable: make the secure path the easy path, beginning with passwords people could actually manage.</p>
+          <dl class="impact-grid">
+            <div>
+              <dt>Impact</dt>
+              <dd data-impact>A personal utility became the foundation for a company focused on usable security.</dd>
+            </div>
+            <div>
+              <dt>Signal</dt>
+              <dd data-metric>Founded in 2005</dd>
+            </div>
+          </dl>
+          <ul class="same-year-list" data-year-events></ul>
+        </aside>
+      </main>
+    </div>
+
+    <dialog class="modal" data-dialog="sources">
+      <button class="modal-close" type="button" data-close aria-label="Close reference materials">Close</button>
+      <h2>Reference Materials</h2>
+      <p>Milestone summaries are based on 1Password public company pages and official announcements.</p>
+      <ul class="source-list" data-sources-list></ul>
+    </dialog>
+
+    <noscript>
+      <div class="noscript">Please enable interactive content to view the 1Password history timeline.</div>
+    </noscript>
+
+    <script type="module" src="scripts/app.js?v=2"></script>
+  </body>
+</html>
